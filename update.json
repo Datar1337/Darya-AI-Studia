@@ -1,16 +1,16 @@
 {
- "version": "1.5.7",
+ "version": "1.5.8",
  "date": "2026-12-18",
- "notes": "Удалённые обновления с GitHub: адрес уже вписан, проверка при запуске включена. Ссылку на страницу GitHub можно вставлять как есть — программа сама сделает прямую ссылку и попробует ветки main и master.",
+ "notes": "Обновление больше не показывает мусор вместо версии и само ищет зеркала (jsDelivr, github raw, API), если провайдер подменяет ответ.",
  "patch": {
-  "md5": "d92be68c1bae05aedbeab33d47bdf1b8",
-  "size": 74634,
-  "url": "https://raw.githubusercontent.com/Datar1337/Darya-AI-Studia/main/Patch-156-157.zip",
-  "from": "1.5.6"
+  "md5": "e70a607cb75deb731021da8163015b6e",
+  "size": 65327,
+  "url": "https://raw.githubusercontent.com/Datar1337/Darya-AI-Studia/main/Patch-157-158.zip",
+  "from": "1.5.7"
  },
  "full": {
-  "md5": "a0ad75e17c5c3ca3154f43dfad380a2e",
-  "size": 2059137,
-  "url": "https://raw.githubusercontent.com/Datar1337/Darya-AI-Studia/main/Darya-Studio-AI-1.5.7.zip"
+  "md5": "97d7b675e250bc95e8b4475df75af8c1",
+  "size": 2062277,
+  "url": "https://raw.githubusercontent.com/Datar1337/Darya-AI-Studia/main/Darya-Studio-AI-1.5.8.zip"
  }
 }
